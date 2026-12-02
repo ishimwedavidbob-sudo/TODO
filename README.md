@@ -1,5 +1,34 @@
-Welcome to our GitHub repository! This collection showcases projects we developed collaboratively as part of our programming journey. Each project reflects our teamwork, creativity, and growing programming skills.
+# Projects
+## Our Projects
+- Hangman Deluxe
+- Tic-Tac-Toe
+- Library Management System
+- File Backup and Restoration Utilities
+- Other C++ Applications
+## Technologies Used
+![C++](https://img.shields.io/badge/C++-blue?logo=cplusplus)
+![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)
+- C++
+- Object-Oriented Programming (OOP)
+- File Handling
+- Standard Template Library (STL)
 
-Our work includes several C++ applications and games, such as Hangman Deluxe, Tic-Tac-Toe, a Library Management System, and file management utilities. Through these projects, we explored different programming concepts and practical ways to solve problems.
+Compile a C++ program:
 
-Feel free to explore our projects and check out the source code. We welcome feedback, suggestions, and ideas for improvement. Thanks for visiting our page!
+```bash
+g++ filename.cpp -o program
+```
+
+Run the program:
+
+```bash
+./program
+```
+
+## Contributors
+
+Developed collaboratively by our team through coding, testing, and problem-solving.
+
+## Feedback
+
+Feel free to explore, suggest improvements, and share your feedback!
