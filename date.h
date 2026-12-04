@@ -10,6 +10,7 @@ private:
 
 public:
     Date();
+    // Throws std::invalid_argument if the date is impossible
     Date(int d, int m, int y);
 
     int getDay() const;
@@ -17,4 +18,4 @@ public:
     int getYear() const;
 };
 
-#endif
+#endif

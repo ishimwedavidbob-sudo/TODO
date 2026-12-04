@@ -3,30 +3,28 @@
 
 #include <string>
 
-using namespace std;
-
 class Patron
 {
 private:
-    string userName;
-    string cardNumber;
-    int owedFees;
+    std::string userName;
+    std::string cardNumber;
+    double owedFees;
 
 public:
     // Constructors
     Patron();
-    Patron(string name, string card, int fees);
+    Patron(std::string name, std::string card, double fees);
 
     // Getters
-    string getUserName() const;
-    string getCardNumber() const;
-    int getOwedFees() const;
+    std::string getUserName() const;
+    std::string getCardNumber() const;
+    double getOwedFees() const;
 
     // Returns true if patron owes fees
     bool owesFees() const;
 
-    // Setter
-    void setFees(int fees);
+    // Setter (throws std::invalid_argument if fees are negative)
+    void setFees(double fees);
 };
 
 #endif

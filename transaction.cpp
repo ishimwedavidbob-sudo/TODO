@@ -1,18 +1,17 @@
 #include "transaction.h"
 
+using namespace std;
+
 Transaction::Transaction()
 {
 }
 
-Transaction::Transaction(Book b,
-                         Patron p,
-                         string act,
-                         Date d)
+Transaction::Transaction(const Book& b,
+                         const Patron& p,
+                         const string& act,
+                         const Date& d)
+    : book(b), patron(p), activity(act), date(d)
 {
-    book = b;
-    patron = p;
-    activity = act;
-    date = d;
 }
 
 Book Transaction::getBook() const
@@ -33,4 +32,4 @@ string Transaction::getActivity() const
 Date Transaction::getDate() const
 {
     return date;
-}
+}

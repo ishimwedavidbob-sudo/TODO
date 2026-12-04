@@ -1,0 +1,3 @@
+chanella 100
+ange 100
+ange 30
