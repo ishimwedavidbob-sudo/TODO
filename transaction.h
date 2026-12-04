@@ -6,28 +6,26 @@
 #include "patron.h"
 #include "date.h"
 
-using namespace std;
-
 class Transaction
 {
 private:
     Book book;
     Patron patron;
-    string activity;
+    std::string activity;
     Date date;
 
 public:
     Transaction();
 
-    Transaction(Book b,
-                Patron p,
-                string act,
-                Date d);
+    Transaction(const Book& b,
+                const Patron& p,
+                const std::string& act,
+                const Date& d);
 
     Book getBook() const;
     Patron getPatron() const;
-    string getActivity() const;
+    std::string getActivity() const;
     Date getDate() const;
 };
 
-#endif
+#endif

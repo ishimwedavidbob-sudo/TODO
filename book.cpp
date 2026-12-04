@@ -1,4 +1,6 @@
-#include "Book.h"
+#include "book.h"
+
+using namespace std;
 
 // Default constructor
 Book::Book()
@@ -117,5 +119,3 @@ ostream& operator<<(ostream& os, const Book& book)
 
     return os;
 }
-#include "book.h"
-

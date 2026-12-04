@@ -1,4 +1,5 @@
 #include <iostream>
+
 using namespace std;
 
 // Global board
@@ -143,15 +144,15 @@ bool isWinner()
 {
     return (
 
-        board[1] == board[2] && board[2] == board[3] ||
+        board[1] == board[2] && board[2] == board[3] || // Check rows
         board[4] == board[5] && board[5] == board[6] ||
         board[7] == board[8] && board[8] == board[9] ||
 
-        board[1] == board[4] && board[4] == board[7] ||
+        board[1] == board[4] && board[4] == board[7] ||// Check columns
         board[2] == board[5] && board[5] == board[8] ||
         board[3] == board[6] && board[6] == board[9] ||
 
-        board[1] == board[5] && board[5] == board[9] ||
+        board[1] == board[5] && board[5] == board[9] ||// Check diagonals
         board[3] == board[5] && board[5] == board[7]
     );
 }

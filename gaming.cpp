@@ -1,5 +1,5 @@
 // Hangman Deluxe
-// Developed by: Your Name
+// Developed by: 
 
 #include <iostream>
 #include <vector>
@@ -32,7 +32,7 @@ vector<string> technology =
 
 vector<string> animals =
 {
-    "elephant",
+    "bull",
     "giraffe",
     "kangaroo",
     "zebra",

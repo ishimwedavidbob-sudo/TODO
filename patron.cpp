@@ -1,5 +1,10 @@
 #include "patron.h"
 
+#include <cmath>
+#include <stdexcept>
+
+using namespace std;
+
 // Default constructor
 Patron::Patron()
 {
@@ -9,11 +14,11 @@ Patron::Patron()
 }
 
 // Parameterized constructor
-Patron::Patron(string name, string card, int fees)
+Patron::Patron(string name, string card, double fees)
 {
     userName = name;
     cardNumber = card;
-    owedFees = fees;
+    setFees(fees);
 }
 
 // Getters
@@ -27,7 +32,7 @@ string Patron::getCardNumber() const
     return cardNumber;
 }
 
-int Patron::getOwedFees() const
+double Patron::getOwedFees() const
 {
     return owedFees;
 }
@@ -39,7 +44,14 @@ bool Patron::owesFees() const
 }
 
 // Setter
-void Patron::setFees(int fees)
+void Patron::setFees(double fees)
 {
-    owedFees = fees;
+    if(!(fees >= 0))
+    {
+        throw invalid_argument("Fees cannot be negative.");
+    }
+
+    // Round to whole cents so tiny floating-point leftovers
+    // are not treated as a debt
+    owedFees = floor(fees * 100 + 0.5) / 100;
 }

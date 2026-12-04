@@ -4,8 +4,6 @@
 #include <iostream>
 #include <string>
 
-using namespace std;
-
 class Book
 {
 public:
@@ -20,9 +18,9 @@ public:
     };
 
 private:
-    string ISBN;
-    string title;
-    string author;
+    std::string ISBN;
+    std::string title;
+    std::string author;
     int copyrightDate;
     bool checkedOut;
     Genre genre;
@@ -32,16 +30,16 @@ public:
     Book();
 
     // Parameterized constructor
-    Book(string isbn,
-         string title,
-         string author,
+    Book(std::string isbn,
+         std::string title,
+         std::string author,
          int copyrightDate,
          Genre genre);
 
     // Getter functions
-    string getISBN() const;
-    string getTitle() const;
-    string getAuthor() const;
+    std::string getISBN() const;
+    std::string getTitle() const;
+    std::string getAuthor() const;
     int getCopyrightDate() const;
     bool isCheckedOut() const;
     Genre getGenre() const;
@@ -57,7 +55,7 @@ public:
     bool operator!=(const Book& other) const;
 
     // Friend output operator
-    friend ostream& operator<<(ostream& os, const Book& book);
+    friend std::ostream& operator<<(std::ostream& os, const Book& book);
 };
 
-#endif
+#endif
